@@ -1,1 +1,1 @@
-bienvenido a la wiki oficial de Day eleven nos gusta el cereal
+Bienvenido a la wiki oficial de ¡Day eleven! donde a todos nos gusta el cereal, excepto a nuestros queridos personajes que por ahora están sufriendo la ira incontrolada de infectados y no pueden concentrarse en comer nada por el momento.
